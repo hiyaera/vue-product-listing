@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Wireless Headphones", "price": 49.99, "category": "Electronics" },
+  { "id": 2, "name": "Bluetooth Speaker", "price": 29.99, "category": "Electronics" },
+  { "id": 3, "name": "T-Shirt", "price": 19.99, "category": "Clothing" },
+  { "id": 4, "name": "Jeans", "price": 39.99, "category": "Clothing" },
+  { "id": 5, "name": "Cookware Set", "price": 89.99, "category": "Kitchen" },
+  { "id": 6, "name": "Blender", "price": 59.99, "category": "Kitchen" },
+  { "id": 7, "name": "JavaScript Basics", "price": 14.99, "category": "Books" },
+  { "id": 8, "name": "Vue 3 Guide", "price": 24.99, "category": "Books" }
+]
